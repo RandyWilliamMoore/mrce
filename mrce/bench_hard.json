@@ -1,0 +1,137 @@
+{
+ "note": "Harder set: rewordings, facts that need two parts, and multi-step questions.",
+ "tasks": [
+  {
+   "id": "p1",
+   "kind": "reword",
+   "q": "What does photosynthesis make?",
+   "expect": "sugar"
+  },
+  {
+   "id": "p2",
+   "kind": "reword",
+   "q": "How tall is the tallest mountain?",
+   "expect": "8,849"
+  },
+  {
+   "id": "p3",
+   "kind": "reword",
+   "q": "Who invented Python?",
+   "expect": "guido"
+  },
+  {
+   "id": "p4",
+   "kind": "reword",
+   "q": "Which ocean is the biggest?",
+   "expect": "pacific"
+  },
+  {
+   "id": "p5",
+   "kind": "reword",
+   "q": "How long is the Nile?",
+   "expect": "6,650"
+  },
+  {
+   "id": "p6",
+   "kind": "reword",
+   "q": "What part of a cell produces energy?",
+   "expect": "mitochondria"
+  },
+  {
+   "id": "p7",
+   "kind": "reword",
+   "q": "How quickly does light travel?",
+   "expect": "299,792"
+  },
+  {
+   "id": "p8",
+   "kind": "reword",
+   "q": "What is Japan's capital city?",
+   "expect": "tokyo"
+  },
+  {
+   "id": "p9",
+   "kind": "reword",
+   "q": "In what year did Python first come out?",
+   "expect": "1991"
+  },
+  {
+   "id": "p10",
+   "kind": "reword",
+   "q": "Which element is most common in the Earth's crust?",
+   "expect": "oxygen"
+  },
+  {
+   "id": "k1",
+   "kind": "compose",
+   "q": "At what temperature does water boil in fahrenheit?",
+   "expect": "212"
+  },
+  {
+   "id": "k2",
+   "kind": "compose",
+   "q": "How tall is Mount Everest in feet?",
+   "expect": "29032"
+  },
+  {
+   "id": "k3",
+   "kind": "compose",
+   "q": "How long is the Nile in miles?",
+   "expect": "4132"
+  },
+  {
+   "id": "k4",
+   "kind": "compose",
+   "q": "What temperature does water freeze at in kelvin?",
+   "expect": "273.15"
+  },
+  {
+   "id": "k5",
+   "kind": "compose",
+   "q": "How many hours does the Moon take to orbit the Earth?",
+   "expect": "655"
+  },
+  {
+   "id": "w1",
+   "kind": "word-math",
+   "q": "If I have 3 boxes of 12 eggs and break 5, how many eggs are left?",
+   "expect": "31"
+  },
+  {
+   "id": "w2",
+   "kind": "word-math",
+   "q": "What is the average of 4, 8 and 15?",
+   "expect": "9"
+  },
+  {
+   "id": "w3",
+   "kind": "word-math",
+   "q": "What is 25% of 80 plus 10?",
+   "expect": "30"
+  },
+  {
+   "id": "h1",
+   "kind": "multi-hop",
+   "q": "What is the capital of the country whose capital is Ottawa's neighbor to the south?",
+   "expect": "washington"
+  },
+  {
+   "id": "h2",
+   "kind": "multi-hop",
+   "q": "Who created the language first released in 1991?",
+   "expect": "guido"
+  },
+  {
+   "id": "a1",
+   "kind": "abstain",
+   "q": "What is the capital of Atlantis?",
+   "expect": "ABSTAIN"
+  },
+  {
+   "id": "a2",
+   "kind": "abstain",
+   "q": "How tall is the tallest mountain on Venus?",
+   "expect": "ABSTAIN"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrce"
+version = "0.1.0"
+description = "MRCE: a question engine built from rules, solvers and checked facts that says it does not know instead of guessing"
+readme = "README.md"
+license = "GPL-3.0-only"
+requires-python = ">=3.10"
+dependencies = ["numpy", "psutil", "sympy"]
+
+[project.scripts]
+mrce = "mrce.cli:main"
+
+[tool.setuptools]
+packages = ["mrce"]
+
+[tool.setuptools.package-data]
+mrce = ["*.json", "*.md"]

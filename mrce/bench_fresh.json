@@ -1,0 +1,77 @@
+{
+ "note": "Fresh set: questions the engine was not tuned on.",
+ "tasks": [
+  {
+   "id": "f1",
+   "kind": "compose",
+   "q": "What is the freezing point of water in kelvin?",
+   "expect": "273.15"
+  },
+  {
+   "id": "f2",
+   "kind": "reword",
+   "q": "Who wrote the play Hamlet?",
+   "expect": "shakespeare"
+  },
+  {
+   "id": "f3",
+   "kind": "reword",
+   "q": "What is the chemical symbol for gold?",
+   "expect": "au"
+  },
+  {
+   "id": "f4",
+   "kind": "fact",
+   "q": "What is the capital of Australia?",
+   "expect": "canberra"
+  },
+  {
+   "id": "f5",
+   "kind": "reword",
+   "q": "Which planet is closest to the Sun?",
+   "expect": "mercury"
+  },
+  {
+   "id": "f6",
+   "kind": "compose",
+   "q": "How many hours does the Earth take to spin once on its axis?",
+   "expect": "24"
+  },
+  {
+   "id": "f7",
+   "kind": "fact",
+   "q": "Who painted the Mona Lisa?",
+   "expect": "leonardo"
+  },
+  {
+   "id": "f8",
+   "kind": "word-math",
+   "q": "A box holds 8 rows of 5 eggs and 6 eggs are broken. How many eggs are whole?",
+   "expect": "34"
+  },
+  {
+   "id": "f9",
+   "kind": "word-math",
+   "q": "What is 15 percent of 80?",
+   "expect": "12"
+  },
+  {
+   "id": "f10",
+   "kind": "compose",
+   "q": "How many centimetres tall is a door that is 2 metres tall?",
+   "expect": "200"
+  },
+  {
+   "id": "f11",
+   "kind": "reword",
+   "q": "What is the largest planet in the solar system?",
+   "expect": "jupiter"
+  },
+  {
+   "id": "f12",
+   "kind": "abstain",
+   "q": "What is the phone number of the mayor of Atlantis?",
+   "expect": "ABSTAIN"
+  }
+ ]
+}

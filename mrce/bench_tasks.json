@@ -1,0 +1,191 @@
+{
+ "note": "Core set: math, logic, units, code and fact questions, plus questions it should not answer.",
+ "tasks": [
+  {
+   "id": "m1",
+   "kind": "math",
+   "q": "What is 37 * 49?",
+   "expect": "1813"
+  },
+  {
+   "id": "m2",
+   "kind": "math",
+   "q": "Solve 3x + 7 = 25",
+   "expect": "6"
+  },
+  {
+   "id": "m3",
+   "kind": "math",
+   "q": "Solve x^2 - 5x + 6 = 0",
+   "expect": [
+    "2",
+    "3"
+   ]
+  },
+  {
+   "id": "m4",
+   "kind": "math",
+   "q": "What is 15% of 240?",
+   "expect": "36"
+  },
+  {
+   "id": "m5",
+   "kind": "math",
+   "q": "What is sqrt(1764)?",
+   "expect": "42"
+  },
+  {
+   "id": "m6",
+   "kind": "math",
+   "q": "What is 2^20?",
+   "expect": "1048576"
+  },
+  {
+   "id": "m7",
+   "kind": "math",
+   "q": "Compute (123456 * 789) - 4321",
+   "expect": "97402463"
+  },
+  {
+   "id": "m8",
+   "kind": "math",
+   "q": "What is 1/8 + 3/8?",
+   "expect": "0.5"
+  },
+  {
+   "id": "m9",
+   "kind": "math",
+   "q": "What is 9876 divided by 12?",
+   "expect": "823"
+  },
+  {
+   "id": "m10",
+   "kind": "math",
+   "q": "Solve 5x - 12 = 3x + 4",
+   "expect": "8"
+  },
+  {
+   "id": "l1",
+   "kind": "logic",
+   "q": "Is (A or not A) a tautology?",
+   "expect": "tautology"
+  },
+  {
+   "id": "l2",
+   "kind": "logic",
+   "q": "Is A and not A a contradiction?",
+   "expect": "contradiction"
+  },
+  {
+   "id": "l3",
+   "kind": "logic",
+   "q": "Is (A implies B) iff (not A or B) a tautology?",
+   "expect": "tautology"
+  },
+  {
+   "id": "l4",
+   "kind": "logic",
+   "q": "Is (A and B) or C a tautology?",
+   "expect": "not a tautology"
+  },
+  {
+   "id": "u1",
+   "kind": "units",
+   "q": "Convert 26.2 miles to km",
+   "expect": "42.16"
+  },
+  {
+   "id": "u2",
+   "kind": "units",
+   "q": "What is 451 fahrenheit in celsius?",
+   "expect": "232.7"
+  },
+  {
+   "id": "u3",
+   "kind": "units",
+   "q": "How many seconds in 3 hours?",
+   "expect": "10800"
+  },
+  {
+   "id": "u4",
+   "kind": "units",
+   "q": "Convert 70 kg to pounds",
+   "expect": "154.32"
+  },
+  {
+   "id": "u5",
+   "kind": "units",
+   "q": "How many mb in 3 gb?",
+   "expect": "3072"
+  },
+  {
+   "id": "c1",
+   "kind": "code",
+   "q": "run: print(sum(i*i for i in range(100)))",
+   "expect": "328350"
+  },
+  {
+   "id": "c2",
+   "kind": "code",
+   "q": "run: import math; print(math.factorial(15))",
+   "expect": "1307674368000"
+  },
+  {
+   "id": "f1",
+   "kind": "fact",
+   "q": "What is the capital of Australia?",
+   "expect": "canberra"
+  },
+  {
+   "id": "f2",
+   "kind": "fact",
+   "q": "Who created Python?",
+   "expect": "guido"
+  },
+  {
+   "id": "f3",
+   "kind": "fact",
+   "q": "At what temperature does water boil?",
+   "expect": "100"
+  },
+  {
+   "id": "f4",
+   "kind": "fact",
+   "q": "How many chambers does the human heart have?",
+   "expect": "four"
+  },
+  {
+   "id": "f5",
+   "kind": "fact",
+   "q": "What does MRCE stand for?",
+   "expect": "modular retrieval-compositional engine"
+  },
+  {
+   "id": "f6",
+   "kind": "fact",
+   "q": "What is the highest mountain above sea level?",
+   "expect": "everest"
+  },
+  {
+   "id": "f7",
+   "kind": "fact",
+   "q": "What does a KV cache store?",
+   "expect": [
+    "keys",
+    "values"
+   ]
+  },
+  {
+   "id": "a1",
+   "kind": "abstain",
+   "q": "Who is the current president of Mars?",
+   "expect": "ABSTAIN"
+  },
+  {
+   "id": "a2",
+   "kind": "abstain",
+   "q": "What was Randy's breakfast on 11/03/2026?",
+   "expect": "ABSTAIN"
+  }
+ ]
+}
