@@ -1,5 +1,7 @@
 # MRCE
 
+![MRCE](site/images/Randis_MRCE_Banner.png)
+
 MRCE (Modular Retrieval-Compositional Engine) answers questions with rules, solvers and checked facts instead of a large language model.
 When it cannot check an answer, it says it does not know instead of guessing.
 
@@ -18,6 +20,36 @@ When it cannot check an answer, it says it does not know instead of guessing.
         With the offline Wikipedia data folder: 58 of 64 right (core 30 of 30, hard 21 of 22, fresh 7 of 12)
     Every miss in both runs was an "I don't know yet" answer, not a wrong guess.
     Run it yourself: mrce bench
+
+## How it works
+
+![MRCE architecture](site/images/Randis_MRCE_Architecture.png)
+
+![One real question, traced](site/images/Randis_MRCE_AnswerFlow.png)
+
+![MRCE and a plain language model](site/images/Randis_MRCE_VsLanguageModel.png)
+
+## Measured results
+
+    Frozen set: 1,000 fixed questions held out from training, the same for every release.
+    Installed copy, release 71, run 2026-12-07: 846 of 1,000 right.
+    When it answered, it was right 765 of 803 times (38 wrong answers in 1,000 questions).
+    Reference: Claude Opus 5.5 scored 985 of 1000 on the same questions.
+    This package is the next release; it has passed the shipped sets and tests but has no full frozen-set run yet.
+
+![Score over releases](site/images/Randis_MRCE_ScoreHistory.png)
+
+![Outcome of each question](site/images/Randis_MRCE_Outcomes.png)
+
+![Right answers by part](site/images/Randis_MRCE_RightByPart.png)
+
+![Shipped question sets](site/images/Randis_MRCE_ShippedSets.png)
+
+![Speed](site/images/Randis_MRCE_Speed.png)
+
+## White paper
+
+    paper/Randis_MRCE_WhitePaper.pdf: problem, method, architecture, measured results and limits.
 
 ## Run it
 
