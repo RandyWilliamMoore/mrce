@@ -35,6 +35,8 @@ Without installing:
 
     python tests/test_engine.py
 
+    136 of 137 tests pass with no extra data; the one left needs the Wikipedia data folder.
+
 ## Optional data
 
     The engine runs with no extra data.
